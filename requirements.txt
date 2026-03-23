@@ -1,0 +1,6 @@
+streamlit
+firebase-admin
+face-recognition
+numpy
+opencv-python
+Pillow
